@@ -61,7 +61,8 @@ Desenvolvedor Full Stack com mais de 6 anos de experiência em PHP, MySQL, HTML,
 
 ## Projetos em Destaque
 
-- **[Conta na Massa](https://github.com/emersonart/conta-na-massa)** — Aplicativo web e mobile para cálculo de custo de ingredientes e precificação de receitas, para cozinheiros e pequenos negócios de alimentação. PHP.
+- **[PodoFlow](https://podoflow.com.br)** — SaaS web para gestão de clínicas de podologia: prontuário e fichas de pacientes, agendamentos, controle de fluxo de caixa, backups em S3 via RustFS e métricas com Umami.
+- **[Conta na Massa](https://conta-na-massa.agilizia.com.br)** — Aplicativo web e mobile para cálculo de custo de ingredientes e precificação de receitas, para cozinheiros e pequenos negócios de alimentação. Despensa com custo por grama dos insumos, ficha técnica com mão de obra e custos fixos, preço sugerido e preço por canal (balcão, delivery e atacado). PHP. Código aberto em [github.com/emersonart/conta-na-massa](https://github.com/emersonart/conta-na-massa).
 - **[Roddo-App](https://github.com/emersonart/Roddo-App)** — App em Vue com Capacitor para gerenciamento de veículos: despesas, abastecimentos e manutenções.
 - **[portfolio-vue](https://github.com/emersonart/portfolio-vue)** — Portfólio de estudo em Vue.js, Tailwind CSS e TypeScript.
 - **[nps-project](https://github.com/emersonart/nps-project)** — Projeto para captação de avaliação de atendimento ao cliente. JavaScript.
