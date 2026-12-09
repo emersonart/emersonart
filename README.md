@@ -96,6 +96,14 @@ Desenvolvedor Full Stack com mais de 6 anos de experiência em PHP, MySQL, HTML,
 - Python e suas Baterias Inclusas — IFRN, 2017 (3h)
 - Curso de PHP — Curso em Vídeo, 2013 – 2016 (40h)
 
+### DIO — 21 certificados
+
+- **Python — 9 módulos, 2025:** Fundamentos do Python, Conhecendo a Linguagem de Programação Python, Ambiente de Desenvolvimento e Primeiros Passos com Python, Tipos de Operadores com Python, Estruturas Condicionais e de Repetição em Python, Manipulando Strings com Python, Trabalhando com Listas em Python, Conhecendo Tuplas em Python e Explorando Conjuntos em Python
+- **Docker — 1 módulo, 2025:** Conhecendo e Instalando o Docker
+- **GitHub Copilot / Microsoft — 4 módulos, 2025:** Conhecendo o GitHub Copilot, Introdução ao Bootcamp Microsoft 50 Anos: GitHub Copilot, Introdução à Experiência Microsoft 50 Anos e Bem-Vindo à Experiência Microsoft IA Copilot
+- **IA / ChatGPT — 6 módulos, 2024:** Introdução à Inteligência Artificial, Aplicações e Impacto da IA no Mundo Atual, Aula Inaugural - Microsoft Copilot AI, Prompts Assertivos para ChatGPT, Como Ingressar no Futuro Agora Mesmo com ChatGPT e Onboarding: Conhecendo a Formação ChatGPT for Devs
+- **Carreira internacional — 1 módulo, 2024:** Módulo 1 - Preparando-se Para Uma Oportunidade Internacional
+
 ## Idiomas
 
 - **Português** — Língua materna
